@@ -63,7 +63,7 @@ Clone both repositories side by side:
 
 ```bash
 git clone https://github.com/Shivansh-Upadhyay/NNLib.git NNLib
-git clone https://github.com/Shivansh-Upadhyay/LTH_I.git LTH_implementation
+git clone https://github.com/Shivansh-Upadhyay/LTH_Implementation.git LTH_implementation
 cd LTH_implementation
 ```
 
