@@ -1,0 +1,38 @@
+# Python environments
+.venv/
+.venv-pytorch/
+
+# Build output
+build/
+cmake-build-*/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and operating system files
+.DS_Store
+.vscode/
+
+# Personal handover notes
+LTH_implementation.md
+
+# Full experiment checkpoints and generated smoke tests
+results/imp_full/
+results/imp_smoke/
+results/imp_timer_smoke/
+results/checkpoints/
+results/raw/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+*.before_newline_fix
+
+# Research papers (cite and link in README instead)
+
+# Original research papers (excluded from Git)
+1903.01611v3.pdf
+1803.03635v5.pdf
